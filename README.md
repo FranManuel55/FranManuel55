@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Francisco Manuel
 
-<!--
-**FranManuel55/FranManuel55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de 5.º año de Ingeniería en Sistemas de Información (UTN FRM, Mendoza).
+Me interesa el análisis de sistemas: hablar con quien tiene el problema, relevar qué necesita y convertirlo en una solución.
 
-Here are some ideas to get you started:
+## Proyectos
+- **Stock para Microbiología, Hospital Notti:** app de inventario hecha con un compañero, en uso desde 2026 (código privado).
+- **Landings para comercios:** relevamiento, desarrollo y entrega con Astro, Tailwind y TypeScript.
+- **[Portfolio](https://github.com/FranManuel55/Portfolio-Francisco-Manuel):** mis proyectos contados como casos.
+- **[LifeJoy](https://github.com/FranManuel55/LifeJoy):** un RPG para equilibrar hábitos de la vida real.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/francisco-manuel-36342a252)
